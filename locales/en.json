@@ -104,7 +104,9 @@
     "dyn_prog": "Dynamic Programming",
     "prog_logic": "Programming Logic",
     "data": "Data",
-    "research_tags": "Researchs"
+    "research_tags": "Researchs",
+    "automation": "Automation",
+    "software_engineering": "Software Engineering"
   },
   "links": {
     "demo": "Live Demo"
