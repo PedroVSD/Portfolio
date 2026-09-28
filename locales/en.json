@@ -60,7 +60,7 @@
     },
     "f1_vrum": {
       "title": "F1 vrum-vrum",
-      "desc": "An API built using FastAPI. The project aims to create an API featuring Formula 1 season data. It will allow users to query drivers, teams, circuits, races, seasons, and results. Planned future features include predictions, statistics, and a dashboard."
+      "desc": "An API built using FastAPI. The project aims to create an API featuring Formula 1 season data. It will allow users to query drivers, teams, circuits, races, seasons, and results."
     },
     "ecommerce": {
       "title": "Gaming E-commerce",
@@ -81,6 +81,10 @@
     "research": {
       "title": "LLMs, economics and BigFive",
       "desc": "For my capstone project, I conducted research integrating Computer science, economics, and psychology. The goal was to use LLMs to simulate decision-making and analyze their strategies, specifically examining how variations across the Big Five personality spectrum and macroeconomic contexts influence those decisions."
+    },
+    "bot_api_f1": {
+      "title": "F1 Bot API",
+      "desc": "An API that uses a Telegram bot to report on races, drivers and the latest news about the sport. This information is collected via scraping and passed to an LLM that condenses and better organizes the text."
     }
   },
   "about_me": {

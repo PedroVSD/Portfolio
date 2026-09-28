@@ -60,7 +60,7 @@
     },
     "f1_vrum": {
       "title": "F1 vrum-vrum",
-      "desc": "Uma API utilizando FastAPI. O intuito do projeto é construir uma API com os dados das temporadas da fórmula 1. A API vai permitir consultar Pilotos, Equipes, Circuitos, Corridas, Temporadas e Resultados. Como futuras funcionalidades estão planejadas Predições, Estatísticas, Dashboard."
+      "desc": "Uma API utilizando FastAPI. O intuito do projeto é construir uma API com os dados das temporadas da fórmula 1. A API vai permitir consultar Pilotos, Equipes, Circuitos, Corridas, Temporadas e Resultados."
     },
     "ecommerce": {
       "title": "E-commerce de jogos",
@@ -81,6 +81,10 @@
     "research": {
       "title": "LLMs, economia e BigFive",
       "desc": "Durante meu TCC desenvolvi uma pesquisa que engloba Computação, economia e psicologia. O intuito foi utilizar LLMs para simular tomadas de decisões e estudar a estratégia das LLMs. E como variações do espectro de personalidade dividido pelo BigFive e contextos macro econômicos influenciam a tomada de decisão."
+    },
+    "bot_api_f1": {
+      "title": "Bot API F1",
+      "desc": "Uma API que utiliza um bot do Telegram para informar sobre corridas, pilotos e as notícias mais recentes sobre o esporte. Essas informações são coletadas via scraping e passadas para uma LLM que condensa e organiza melhor o texto."
     }
   },
   "about_me": {
