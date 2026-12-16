@@ -306,6 +306,7 @@ a {
         transparent 90%
     );
     color: var(--btn-text-on-accent);
+    white-space: nowrap;
 }
 
 .hero-text p {
@@ -433,32 +434,42 @@ a {
 
 /* F1 Telemetry Hero — apenas a animação (sem legenda/emblemas) */
 .f1-telemetry {
-    width: 360px;
-    height: 360px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    position: relative;
+    width: 100%;
+    max-width: 500px;
 }
 
 .f1-track-svg {
     width: 100%;
-    max-width: 340px;
     height: auto;
     display: block;
     overflow: visible;
-    filter: drop-shadow(0 10px 28px var(--shadow));
 }
 
-.track-line {
-    animation: dashMove 1.1s linear infinite;
+.track-asphalt,
+.track-trail,
+.track-start {
+    fill: none;
 }
 
-@keyframes dashMove {
-    to {
-        stroke-dashoffset: -32;
-    }
+.track-asphalt {
+    stroke: color-mix(in srgb, var(--text-color) 13%, var(--bg-color));
+    stroke-width: 20;
 }
+
+.track-trail {
+    stroke: var(--accent-color);
+    stroke-width: 3;
+    stroke-dasharray: 0 10000;
+    opacity: 0.5;
+}
+
+.track-start {
+    stroke: var(--text-secondary);
+    stroke-width: 3;
+}
+
+.car-body { fill: var(--accent-color); }
+.car-tyre { fill: var(--text-color); }
 
 /* =========================================
    4. PROJETOS
@@ -755,13 +766,8 @@ footer {
     }
 
     .f1-telemetry {
-        width: 280px;
-        height: 280px;
+        max-width: 400px;
         margin: 0 auto;
-    }
-
-    .f1-track-svg {
-        max-width: 260px;
     }
 }
 
@@ -820,11 +826,5 @@ footer {
     .social-links a {
         width: 100%;
         text-align: center;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .track-line {
-        animation: none !important;
     }
 }

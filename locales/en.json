@@ -5,8 +5,8 @@
     "contact": "Contact"
   },
   "hero": {
-    "greeting": "Hello, my name is Pedro Vitor",
-    "bio": "I am a Computer Science student and junior data scientist. I always focusing on Data Science and Software Engineering. And when i have time, i also study software architecture and system design, with the goal of becoming a Machine Learning Engineer.",
+    "greeting": "Hello, my name is",
+    "bio": "I am a Computer Science student and junior data scientist. I have always focused on Data Science and Software Engineering. When I have time, I also study software architecture and system design, with the goal of becoming a Machine Learning Engineer.",
     "en_notice": "Hello, and thanks for the visit. If you do not know portuguese, you can translate to english by clicking in the translate button on the menu.",
     "btn_projects": "View Projects",
     "btn_contact": "Get in touch"
@@ -128,7 +128,7 @@
       "about_p1": "This project implements and compares two classic paradigms: memory-based CF (KNN) and model-based (Funk SVD). The goal was to understand trade-offs in complexity, interpretability and rating prediction accuracy.",
       "about_p2": "The full pipeline covered cleaning and organizing the dataset, normalization, train/validation/test split, training and evaluation. For SVD, latent factors for users and items were learned via regularized matrix factorization.",
       "gallery_title": "Charts and Results",
-      "gallery_desc": "Replace the images below with your charts: loss curve, rating distribution and RMSE comparison. Swap the SVGs in img/.",
+      "gallery_desc": "Model RMSE as a function of latent factors (SVD) and K values (KNN).",
       "gallery_img1_alt": "SVD loss curve chart",
       "gallery_img1_caption": "Graph representing the RMSE value in relation to the quantity of latent factors.",
       "gallery_img2_alt": "Rating distribution",
@@ -522,6 +522,36 @@
       "conclusion_title": "Partial results",
       "conclusion_p": "Agreeableness and Neuroticism had highest impact on cooperation; recession increased risk aversion even in extraverts. Paper in progress.",
       "btn_github": "Access library",
+      "footer": "2025 Pedro Vitor. Thanks for visiting. :)"
+    },
+    "classificacao_titanic": {
+      "back": "Back to projects",
+      "about_title": "About the project",
+      "gallery_title": "Gallery — Charts and Results",
+      "method_title": "Methodology",
+      "tech_title": "Technologies",
+      "conclusion_title": "Conclusion",
+      "btn_github": "View on GitHub",
+      "footer": "2025 Pedro Vitor. Thanks for visiting. :)"
+    },
+    "regressao_linear": {
+      "back": "Back to projects",
+      "about_title": "About the project",
+      "gallery_title": "Gallery — Charts and Results",
+      "method_title": "Methodology",
+      "tech_title": "Technologies",
+      "conclusion_title": "Conclusion",
+      "btn_github": "View on GitHub",
+      "footer": "2025 Pedro Vitor. Thanks for visiting. :)"
+    },
+    "rede_matematica": {
+      "back": "Back to projects",
+      "about_title": "About the project",
+      "gallery_title": "Gallery — Charts and Results",
+      "method_title": "Methodology",
+      "tech_title": "Technologies",
+      "conclusion_title": "Conclusion",
+      "btn_github": "View on GitHub",
       "footer": "2025 Pedro Vitor. Thanks for visiting. :)"
     }
   }
