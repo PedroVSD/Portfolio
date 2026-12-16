@@ -1,4 +1,7 @@
 {
+  "meta": {
+    "title": "Pedro Vitor | Cientista de Dados"
+  },
   "navbar": {
     "about": "Sobre",
     "projects": "Projetos",
@@ -17,80 +20,80 @@
     "neural_networks": "Redes Neurais",
     "software_engineering": "Engenharia de software",
     "algorithms": "Algoritmos",
-    "researchs": "Pesquisas",
+    "researchs": "Pesquisa",
     "rec_system": {
       "title": "Sistema de recomendação",
-      "desc": "Implementei e avaliei dois sistemas de recomendação: uma abordagem baseada em memória utilizando KNN e uma abordagem baseada em modelo utilizando SVD by Funk. O pipeline envolveu limpeza e organização do dataset, normalização dos dados, treinamento dos modelos e avaliação de desempenho. Na abordagem baseada em SVD, foram aprendidos fatores latentes de usuários e itens para modelar suas interações. Em ambas as abordagens, realizei hiperparametrização para otimizar os modelos e comparar seu desempenho. O modelo apresentou RMSE de 0,8527 e RMSE de validação de 0,9313. O projeto inclui um artigo com a metodologia, experimentos e resultados detalhados."
+      "desc": "Comparei duas abordagens de recomendação: KNN, baseada em memória, e SVD by Funk, baseada em modelo. O SVD teve o melhor resultado, com RMSE de 0,9313 na validação. O projeto inclui um artigo com a metodologia e os experimentos.",
+      "short": "KNN e SVD comparados na previsão de notas, com artigo."
     },
     "movie_rec": {
       "title": "Sistema de recomendação de filmes",
-      "desc": "Um simples sistema de recomendação de filmes que diferente do descrito acima, foi feito utilizando a biblioteca Scickit learn. O usuário escolhe a quantidade de filmes que deseja avaliar e dá a nota para cada um. Com isso o sistema recomenda uma lista de filmes que ele possivelmente irá gostar. Nessa implementação foram feitas duas engenharias, uma utilizando sopa de palavras e uma que não utilizava essa abordagem."
+      "desc": "O usuário dá notas a alguns filmes e recebe uma lista de sugestões. Feito com Scikit-learn, compara uma versão com bag of words e outra sem. Nos meus testes, a versão sem bag of words se aproximou mais do gosto dos usuários."
     },
     "mini_course": {
-      "title": "Mini curso de aprendizado de máquina.",
-      "desc": "Planejamento e lecionamento de um mini curso introdutório abordando conceitos de aprendizado supervisionado, incluindo Regressão Linear, Regressão Logística, Árvores de Decisão e Clusterização. O curso apresentou de forma prática e didatica todas as etapas do pipeline de machine learning, desde pré-processamento, treino e avaliação de modelos, utilizando Python e Scikit-learn. Uma vez que a apresentação foi aberta a comunidade acadêmica em geral."
+      "title": "Mini curso de aprendizado de máquina",
+      "desc": "Planejei e ministrei um curso introdutório aberto à comunidade acadêmica. Ele percorre todo o pipeline de machine learning em Python e Scikit-learn, com regressão, classificação e clusterização."
     },
     "data_analysis": {
       "title": "Análise de dados",
-      "desc": "Foi realizada uma (EDA) análise exploratória do dados, utilizando os próprios dados coletados pelo IBGE(Instituto Brasileiro de Geografia e Estatistica). O intuito do trabalho foi realizar a mineração dos dados e com isso encontrar dados ocultos para melhor atenção aos casos necessários. Durante a análise foram realizados tratamento dos dados e clusterização dos mesmos para melhor análise."
+      "desc": "Análise exploratória de dados do IBGE para encontrar padrões e grupos que merecem mais atenção. Inclui tratamento dos dados e clusterização dos perfis."
     },
     "assoc_rules": {
       "title": "Regras de associação",
-      "desc": "A análise desse projeto foi realizada de forma diferente. Utilizando regras de associação, como Support ,Confidence ,Lift ,Conviction. Visando a exploração e descoberta de quais ocorridos e caracteristicas levavam um cliente a abandonar um serviço de uma empresa de telefonia. De outra forma, analisar o que levava uma pessoa ao churn. Além das regras de associação foi utilizado o algoritmo FP-Growth para auxiliar na análise dos dados."
+      "desc": "Investiguei o que leva clientes de uma empresa de telefonia a cancelar o serviço (churn). Usei FP-Growth e métricas como support, confidence, lift e conviction para identificar os perfis de risco."
     },
     "clustering": {
       "title": "Clustering",
-      "desc": "Foi feita a análise e clusterização de um conjunto de dados sobre como era o rendimento de estudantes em uma escola, para descobrir como era o perfil dos alunos e como era a sua correlação. E se necessário, aplicar medidas poderiam ajudar aqueles com redimento não muito bom. Previarmente foi feita o ETL dos dados e também teve a necessidade da aplicação do PCA para ter uma melhor visualização dos grupos formados. Para o agrupamento foi utilizado o algortimo K-prototypes devido a sua capacidade de conseguir unir dados categóricos e não categóricos em cluster."
+      "desc": "Agrupei estudantes por perfil e rendimento escolar para apontar quem pode precisar de apoio. Usei K-Prototypes, que combina dados numéricos e categóricos, e PCA para visualizar os grupos."
     },
     "embedding_cluster": {
       "title": "Cluster de Embeddings",
-      "desc": "Experimento para análise de proximidade semântica com embeddings: frases e adjetivos são vetorizados e agrupados para revelar como modelos de linguagem organizam significados no espaço latente. O pipeline inclui geração de embeddings, redução de dimensionalidade (PCA/UMAP), clusterização e visualização interativa para validar hipóteses de prompt engineering e similaridade textual."
+      "desc": "Experimento que mede a proximidade semântica entre frases e adjetivos ligados à personalidade. Os textos viram embeddings, são agrupados e visualizados com PCA/UMAP para apoiar a criação de prompts."
     },
     "rnn": {
-      "title": "Rede neural recorrente",
-      "desc": "Neste projeto, desenvolvi um classificador de imagens utilizando o conjunto de dados CIFAR-10. Para a validação, utilizei a técnica de holdout, dividindo os dados em 80% para treinamento, 10% para teste e 10% para validação. Para reduzir o overfitting, apliquei a técnica de data augmentation, realizando operações de espelhamento, rotação e normalização das imagens durante o treinamento."
+      "title": "Rede neural convolucional (CNN)",
+      "desc": "Classificador de imagens do CIFAR-10, com 10 classes, feito em PyTorch. Para reduzir o overfitting, usei data augmentation com espelhamento e rotação das imagens."
     },
     "encoders": {
-      "title": "Rede neural recorrente(encoders)",
-      "desc": "Criei um detector de anomalias utilizando VAEs. Assim, a rede neural aprende a distinguir entre uma imagem que ela reconhece e uma que não reconhece. Para este projeto, utilizei o conjunto de dados Fashion-MNIST. Novamente, empreguei a técnica de holdout para dividir o conjunto de dados na proporção 80/10/10. A compressão do modelo reduz a dimensionalidade de 748 para 32 dimensões."
+      "title": "Autoencoder variacional (VAE)",
+      "desc": "Detector de anomalias treinado com o Fashion-MNIST: a rede aprende a reconhecer imagens conhecidas e a sinalizar as que fogem do padrão. O modelo comprime cada imagem de 784 para 32 dimensões."
     },
     "lstm": {
       "title": "Rede neural LSTM",
-      "desc": "Desenvolvi um estimador de preço para o Bitcoin utilizando LSTM. Utilizei o histórico de variações de preço da moeda, mas considerei apenas dados a partir de 2023. Por quê? Porque meu experimento levava mais de 6 horas para ser concluído, isso utilizando a GPU do Google Colab. Normalizei os atributos usando o z-score, pois essa é (até onde sei) a melhor maneira de normalizar sem causar flutuações significativas nas médias e nos desvios-padrão dos dados, nem permitir que eles sejam influenciados por variações extremas."
-    },
-    "f1_vrum": {
-      "title": "F1 vrum-vrum",
-      "desc": "Uma API utilizando FastAPI. O intuito do projeto é construir uma API com os dados das temporadas da fórmula 1. A API vai permitir consultar Pilotos, Equipes, Circuitos, Corridas, Temporadas e Resultados."
+      "desc": "Estimador do preço do Bitcoin a partir do histórico de preços desde 2023. Os dados foram normalizados com z-score, e o treino levou mais de 6 horas na GPU do Google Colab."
     },
     "ecommerce": {
       "title": "E-commerce de jogos",
-      "desc": "Construí uma plataforma de e-commerce full stack utilizando AdonisJS que roda sobre o NodeJS. A plataforma se trata de uma loja de jogos, seguindo o padrão MVC para diversas plataformas, desde PC até o PS5. O backend do projeto foi construído com uma API REST, contendo autenticação, controle de sessões e gerênciamento de banco de dados(SQLite). O controle do banco de dados foi feito utilizando ORM, tendo migrations e seeders, e foi utilizado a API RWAG para a população de dados. Como funcionalidades do projeto há, CRUD de usuários e itens com painel administrativo, lista de desejos e sistema de comentários. Além disso o projeto contém debouncing e paginação para consultas ao banco de dados, persistência de carrinho de compras e a integração do gateway de pagamentos Stripe."
+      "desc": "Loja de jogos full stack em AdonisJS, com API REST, autenticação, painel administrativo e pagamentos via Stripe. Também tem lista de desejos, comentários e carrinho persistente."
     },
     "hub_alunos": {
       "title": "HUB de Alunos",
-      "desc": "Plataforma colaborativa para conectar estudantes: compartilhamento de materiais por disciplina, fóruns tira-dúvidas, mural de eventos e sistema de mentoria. Construída com Next.js App Router, autenticação RBAC, Prisma + Postgres, validação Zod e design mobile-first."
+      "desc": "Plataforma para estudantes compartilharem materiais, tirarem dúvidas, acompanharem eventos e encontrarem mentoria. Feita com Next.js, Prisma e Postgres."
     },
     "refatoracao_extensao": {
       "title": "Refatoração do Projeto de Extensão",
-      "desc": "Modernização de sistema legado de extensão universitária via Strangler Fig: de monolito acoplado para Clean Architecture com SOLID, inversão de dependência, suíte de testes (18% → 74% cobertura), Docker e CI/CD — reduzindo deploy de 45min para 6min."
+      "desc": "Reduzi o tempo de deploy de 45 para 6 minutos e elevei a cobertura de testes de 18% para 74% em um sistema legado da universidade. A migração para Clean Architecture foi gradual, com Docker e CI/CD."
     },
     "comp_prog": {
       "title": "Programação competitiva e algoritmos",
-      "desc": "Parte referente ao meu estudo/projetos de estudo em algoritmos. O que me levou ao estudo para participar de maratonas de programação. Também há resoluções de alguns problemas do leetcode."
+      "desc": "Meus estudos de algoritmos e estruturas de dados para maratonas de programação, com soluções de problemas do LeetCode."
     },
     "research": {
       "title": "LLMs, economia e BigFive",
-      "desc": "Durante meu TCC desenvolvi uma pesquisa que engloba Computação, economia e psicologia. O intuito foi utilizar LLMs para simular tomadas de decisões e estudar a estratégia das LLMs. E como variações do espectro de personalidade dividido pelo BigFive e contextos macro econômicos influenciam a tomada de decisão."
+      "desc": "Pesquisa do meu TCC que une computação, economia e psicologia. Uso LLMs para simular decisões econômicas e analisar como a personalidade (Big Five) e o contexto macroeconômico influenciam as escolhas.",
+      "short": "Como a personalidade influencia decisões simuladas por LLMs."
     },
     "bot_api_f1": {
-      "title": "Bot API F1",
-      "desc": "Uma API que utiliza um bot do Telegram para informar sobre corridas, pilotos e as notícias mais recentes sobre o esporte. Essas informações são coletadas via scraping e passadas para uma LLM que condensa e organiza melhor o texto."
-    }
+      "title": "Bot e API de F1",
+      "desc": "Bot do Telegram que informa sobre corridas, pilotos e notícias da Fórmula 1. Os dados são coletados via scraping e resumidos por uma LLM. O projeto também inclui a F1 vrum-vrum, uma API em FastAPI para consultar dados das temporadas.",
+      "short": "Notícias e corridas no Telegram, resumidas por uma LLM."
+    },
+    "featured": "Destaques"
   },
   "about_me": {
     "title": "Um pouco sobre mim",
     "subtitle": "Um pouco sobre meu aprendizado",
-    "desc": "Durante a faculdade comecei meus estudos pela linguagem C. Depois disso ao estudar POO aprendi sobre o conceito utilizando a linguagem JAVA, isso vendo polimorfismo, herança e encapsulamento. Também estudei um pouco de C++ para programação competitiva. Como há no portifólio também já utilizei a linguagem TypeScript para construir um e-commerc com NodeJS(utilizando agentes). Atualmente tenho focado mais em python, Golang e SQL. Onde tenho estudo mais a parte prática, um pouco de modelagem e Querys(uma vez que as aulas de banco de dados não foram lá essas coisas) por conta do caminho que pretendo seguir, Ciência de dados/MLOps. Utilizo linux em meu laptop para programar e também para aprendizado que envolve docker, terminal etc.  Na faculdade também dirigi meus estudos para a área de inteligência artificial, estudando matérias como inteligência artificial, aprendizado de máquina, mineração de dados, redes neurais, processamento de linguagem natural e sistemas de recomendação. Agora estou estudando outro eixo, a parte de engenharia e arquitetura de software. Para finalizar, venho estudando system desing."
+    "desc": "Comecei a programar em C, aprendi orientação a objetos com Java e estudei C++ para programação competitiva. Também usei TypeScript e Node.js, com apoio de agentes, para construir um e-commerce. Hoje meu foco é Python, Go e SQL, voltado para Ciência de Dados e MLOps. Na faculdade, direcionei meus estudos para inteligência artificial: aprendizado de máquina, mineração de dados, redes neurais, processamento de linguagem natural e sistemas de recomendação. No dia a dia uso Linux e Docker, e venho estudando arquitetura de software e system design."
   },
   "contact": {
     "title": "Pode entrar em contato",
@@ -113,7 +116,8 @@
     "software_engineering": "Engenharia de software"
   },
   "links": {
-    "demo": "Demo Online"
+    "demo": "Demo Online",
+    "view_project": "Ver projeto"
   },
   "footer": {
     "text": "2025 Pedro Vitor. Obrigado pela visita. :)"
@@ -154,7 +158,7 @@
       "about_p1": "Diferente do sistema anterior (colaborativo), este é um recomendador baseado em conteúdo. O usuário escolhe quantos filmes avaliar, dá notas, e o sistema calcula similaridade para sugerir novos títulos.",
       "about_p2": "Duas abordagens foram utilizada: com bag-of-words (sopa de palavras) unindo gêneros, atores/diretores e sinopse em um vetor TF-IDF. E outra sem bag-of-words, usando apenas metadados estruturados. A comparação evidencia o ganho de contexto textual.",
       "gallery_title": "Galeria, vetorização e Ranking",
-      "gallery_desc": "Adicione aqui: matriz TF-IDF esparsa, heatmap de similaridade e exemplo de ranking top-N. Substitua os SVGs em img/.",
+      "gallery_desc": "Matriz TF-IDF, heatmap de similaridade e exemplo de ranking top-N.",
       "gallery_img1_alt": "Visualização da matriz TF-IDF",
       "gallery_img1_caption": "Figura 1: Filmes avaliados X filmes recomendados",
       "gallery_img2_alt": "Heatmap de similaridade cosseno",
@@ -179,7 +183,7 @@
       "about_p1": "Curso que planejei e lecionei, aberto à comunidade acadêmica, com foco prático e didático. Abordei aprendizado supervisionado, entrando em tópicos como regressão linear, regressão logística e árvores de decisão. Já na parte de não supervisionado, entrei em detalhes sobre o tema de clusterização.",
       "about_p2": "Durante o curso me preocupei em mostrar como funciona o pipeline de um simples projeto de dados. Porém explicando como as coisas funcionam por baixo dos panos. Cobri toda a parte matemática, estatistica e algoritmica da coisa. Desde coleta/entendimento dos dados → pré-processamento → treino → avaliação (métricas, matriz de confusão, curva ROC) → discussão de overfitting/underfitting. Tudo em Python com Scikit-learn.",
       "gallery_title": "Galeria: Alguns gráficos da aula",
-      "gallery_desc": "Insira prints dos slides, fotos da aula e gráficos de métricas usados em sala.",
+      "gallery_desc": "Slides, fotos da aula e gráficos de métricas usados em sala.",
       "gallery_img1_alt": "Slide do pipeline de ML",
       "gallery_img1_caption": "Figura 1: Slide: pipeline completo de ML.",
       "gallery_img2_alt": "Foto da aula presencial",
@@ -204,7 +208,7 @@
       "about_p1": "Usando microdados públicos do IBGE, realizei uma Análise Exploratória (EDA) ponta-a-ponta: entendimento do dicionário de variáveis, tratamento de inconsistências, imputação, normalização e visualização de correlações para minerar insights ocultos.",
       "about_p2": "A segunda fase foi clusterização para agrupar perfis similares, permitindo leitura segmentada dos dados ao invés de média geral.",
       "gallery_title": "Galeria — EDA Visual",
-      "gallery_desc": "Substitua por: heatmap de correlação, histogramas por região e PCA dos clusters.",
+      "gallery_desc": "Heatmap de correlação, histogramas por região e PCA dos clusters.",
       "gallery_img1_alt": "Heatmap de correlação",
       "gallery_img1_caption": "Figura 1 — Heatmap de correlação entre variáveis IBGE.",
       "gallery_img2_alt": "Histogramas por faixa etária e renda",
@@ -229,7 +233,7 @@
       "about_p1": "Em vez de EDA tradicional, a análise foi guiada por regras de associação para descobrir combinações de atributos que antecedem o churn (abandono de serviço). Métricas como Support, Confidence, Lift e Conviction foram usadas para filtrar regras relevantes.",
       "about_p2": "O algoritmo FP-Growth (via mlxtend) acelerou a mineração de itemsets frequentes em relação ao Apriori, permitindo testar múltiplos thresholds de suporte.",
       "gallery_title": "Galeria — Regras e Itemsets",
-      "gallery_desc": "Inclua grafo de regras, top itemsets frequentes e lift vs confidence scatter.",
+      "gallery_desc": "Grafo de regras, itemsets mais frequentes e dispersão de lift vs confidence.",
       "gallery_img1_alt": "Grafo de regras de associação",
       "gallery_img1_caption": "Figura 1 — Grafo antecedente → consequente (tamanho = support, cor = lift).",
       "gallery_img2_alt": "Tabela de itemsets frequentes",
@@ -254,7 +258,7 @@
       "about_p1": "Dataset de rendimento escolar com atributos numéricos (notas, frequência, horas de estudo) e categóricos (turno, escolaridade dos pais, método). O objetivo foi descobrir perfis de alunos e suas correlações para agir onde há baixo rendimento.",
       "about_p2": "O diferencial foi o uso do K-Prototypes — extensão do K-Means que lida simultaneamente com variáveis mistas — ao invés de descartar categóricas. PCA foi aplicado apenas para visualização 2D.",
       "gallery_title": "Galeria — Clusters e Perfis",
-      "gallery_desc": "Adicione PCA 2D, radar por cluster e silhouette.",
+      "gallery_desc": "PCA 2D, radar por cluster e silhouette.",
       "gallery_img1_alt": "Projeção PCA 2D dos clusters",
       "gallery_img1_caption": "Figura 1 — Clusters projetados em 2D via PCA.",
       "gallery_img2_alt": "Radar de perfil por cluster",
@@ -279,7 +283,7 @@
       "about_p1": "O projeto se trata de uma clusterização por similaridade semântica. Durante meu TCC, propus uma ideia para um problema a qual tinha para realizar os experimentos. Unir prompt, psicologia e similaridade. Logo, pensei, porquê não fazer os embeddings para menssurar a proximidade das frases e adjetivos?",
       "about_p2": "Essas frases e adjetivos são relacionados ao modelo de divisão de personalidade proposto por Goldberg em seu estudo. Já as frases são frases são do conjunto de estudo realizado pelo IPIP. Então realizei os embeddgins de todos esses textos, e medi a similaridade das frases para com os adjetivos.",
       "gallery_title": "Galeria — Espaço Vetorial e Clusters",
-      "gallery_desc": "Substitua pelos seus gráficos: UMAP 2D dos embeddings, heatmap de similaridade e dendrograma/hierarquia dos clusters.",
+      "gallery_desc": "UMAP 2D dos embeddings, heatmap de similaridade e hierarquia dos clusters.",
       "gallery_img1_alt": "Projeção UMAP 2D dos embeddings",
       "gallery_img1_caption": "Figura 1 — UMAP 2D: frases e adjetivos coloridos por cluster. Proximidade = similaridade semântica.",
       "gallery_img2_alt": "Heatmap de similaridade cosseno",
@@ -379,12 +383,12 @@
       "about_p1": "O F1 Vrum-Vrum é uma API REST construída com FastAPI com o objetivo de centralizar e expor dados históricos e atuais de Fórmula 1. Tive a ideia simplesmente com o intuito de aprender e treinar a construção de APIs",
       "about_p2": "A API permite consultar Pilotos, Equipes, Circuitos, Corridas, Temporadas e Resultados. Mas como MVP, o que é possivel fazer é receber notícias e informações sobre os finais de semana das corridas diretamente no telegram ou email. O projeto roda com Docker.",
       "gallery_title": "Um pouco da API",
-      "gallery_desc": "Diagrama ER, Swagger UI e exemplo de resposta JSON.",
+      "gallery_desc": "Notícias da corrida, Swagger UI e mensagens no Telegram.",
       "gallery_img1_alt": "Notícias",
       "gallery_img1_caption": "Figura 1: Notícias sobre a corrida",
       "gallery_img2_alt": "Swagger UI da FastAPI",
       "gallery_img2_caption": "Figura 2: Documentação automática em /docs.",
-      "gallery_img3_alt": "Exemplo de resposta JSON",
+      "gallery_img3_alt": "Mensagens no Telegram",
       "gallery_img3_caption": "Figura 3: Mensagens no telegram.",
       "method_title": "Arquitetura",
       "method_p": "FastAPI + SQLAlchemy + Postgres + Docker. Routers, schemas Pydantic, models e services. Migrations e tipagem forte.",

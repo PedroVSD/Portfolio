@@ -3,8 +3,18 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Meu Portfólio</title>
-        <link rel="stylesheet" href="css/style.css" />
+        <title data-i18n="meta.title">Pedro Vitor | Cientista de Dados</title>
+        <meta name="description" content="Portfólio de Pedro Vitor, cientista de dados júnior: projetos de ciência de dados, redes neurais, LLMs e engenharia de software." />
+        <meta property="og:type" content="website" />
+        <meta property="og:locale" content="pt_BR" />
+        <meta property="og:title" content="Pedro Vitor | Cientista de Dados" />
+        <meta property="og:description" content="Portfólio de Pedro Vitor, cientista de dados júnior: projetos de ciência de dados, redes neurais, LLMs e engenharia de software." />
+        <meta property="og:url" content="https://pedrovsd.github.io/Portfolio/" />
+        <meta property="og:image" content="https://pedrovsd.github.io/Portfolio/img/preview.png" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <link rel="stylesheet" href="css/style.css?v=3" />
         <link
             href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap"
             rel="stylesheet"
@@ -167,12 +177,30 @@
 
         <section id="projetos" class="container">
             <h2 data-i18n="projects.title">Meus Projetos</h2>
+            <h2 data-i18n="projects.featured">Destaques</h2>
+            <div class="featured-grid">
+                <a class="project-card featured-card ciencia-dados" href="projetos/sistema-recomendacao.html">
+                    <h3 data-i18n="projects.rec_system.title">Sistema de recomendação</h3>
+                    <p data-i18n="projects.rec_system.short">KNN e SVD comparados na previsão de notas, com artigo.</p>
+                    <span class="featured-link"><span data-i18n="links.view_project">Ver projeto</span> <span aria-hidden="true">→</span></span>
+                </a>
+                <a class="project-card featured-card pesquisa" href="projetos/pesquisa-llm-bigfive.html">
+                    <h3 data-i18n="projects.research.title">LLMs, economia e BigFive</h3>
+                    <p data-i18n="projects.research.short">Como a personalidade influencia decisões simuladas por LLMs.</p>
+                    <span class="featured-link"><span data-i18n="links.view_project">Ver projeto</span> <span aria-hidden="true">→</span></span>
+                </a>
+                <a class="project-card featured-card desenvolvimento" href="projetos/f1_vrum.html">
+                    <h3 data-i18n="projects.bot_api_f1.title">Bot e API de F1</h3>
+                    <p data-i18n="projects.bot_api_f1.short">Notícias e corridas no Telegram, resumidas por uma LLM.</p>
+                    <span class="featured-link"><span data-i18n="links.view_project">Ver projeto</span> <span aria-hidden="true">→</span></span>
+                </a>
+            </div>
             <h2 data-i18n="projects.data_science">Ciência de dados</h2>
             <div class="projects-grid ciencia-dados">
                 <div class="project-card">
                     <h3 data-i18n="projects.rec_system.title">Sistema de recomendação</h3>
                     <p data-i18n="projects.rec_system.desc">
-                        Implementei e avaliei dois sistemas de recomendação: uma abordagem baseada em memória utilizando KNN e uma abordagem baseada em modelo utilizando SVD by Funk. O pipeline envolveu limpeza e organização do dataset, normalização dos dados, treinamento dos modelos e avaliação de desempenho. Na abordagem baseada em SVD, foram aprendidos fatores latentes de usuários e itens para modelar suas interações. Em ambas as abordagens, realizei hiperparametrização para otimizar os modelos e comparar seu desempenho. O modelo apresentou RMSE de 0,8527 e RMSE de validação de 0,9313. O projeto inclui um artigo com a metodologia, experimentos e resultados detalhados.
+                        Comparei duas abordagens de recomendação: KNN, baseada em memória, e SVD by Funk, baseada em modelo. O SVD teve o melhor resultado, com RMSE de 0,9313 na validação. O projeto inclui um artigo com a metodologia e os experimentos.
                     </p>
                     <div class="tech-stack">
                         <span>Python</span> <span data-i18n="tags.machine_learning">Aprendizado de máquina</span>
@@ -206,7 +234,7 @@
                 <div class="project-card">
                     <h3 data-i18n="projects.movie_rec.title">Sistema de recomendação de filmes</h3>
                     <p data-i18n="projects.movie_rec.desc">
-                        Um simples sistema de recomendação de filmes que diferente do descrito acima, foi feito utilizando a biblioteca Scickit learn. O usuário escolhe a quantidade de filmes que deseja avaliar e dá a nota para cada um. Com isso o sistema recomenda uma lista de filmes que ele possivelmente irá gostar. Nessa implementação foram feitas duas engenharias, uma utilizando sopa de palavras e uma que não utilizava essa abordagem
+                        O usuário dá notas a alguns filmes e recebe uma lista de sugestões. Feito com Scikit-learn, compara uma versão com bag of words e outra sem. Nos meus testes, a versão sem bag of words se aproximou mais do gosto dos usuários.
                     </p>
                     <div class="tech-stack">
                         <span>Python</span> <span data-i18n="tags.machine_learning">Aprendizado de máquina</span>
@@ -238,9 +266,9 @@
                 </div>
 
                 <div class="project-card">
-                    <h3 data-i18n="projects.mini_course.title">Mini curso de aprendizado de máquina.</h3>
+                    <h3 data-i18n="projects.mini_course.title">Mini curso de aprendizado de máquina</h3>
                     <p data-i18n="projects.mini_course.desc">
-                        Planejamento e lecionamento de um mini curso introdutório abordando conceitos de aprendizado supervisionado, incluindo Regressão Linear, Regressão Logística, Árvores de Decisão e Clusterização. O curso apresentou de forma prática e didatica todas as etapas do pipeline de machine learning, desde pré-processamento, treino e avaliação de modelos, utilizando Python e Scikit-learn. Uma vez que a apresentação foi aberta a comunidade acadêmica em geral.
+                        Planejei e ministrei um curso introdutório aberto à comunidade acadêmica. Ele percorre todo o pipeline de machine learning em Python e Scikit-learn, com regressão, classificação e clusterização.
                     </p>
                     <div class="tech-stack">
                         <span>Python</span> <span data-i18n="tags.statistics">Estatística</span>
@@ -273,7 +301,7 @@
                 <div class="project-card">
                     <h3 data-i18n="projects.data_analysis.title">Análise de dados</h3>
                     <p data-i18n="projects.data_analysis.desc">
-                        Foi realizada uma (EDA) análise exploratória do dados, utilizando os próprios dados coletados pelo IBGE(Instituto Brasileiro de Geografia e Estatistica). O intuito do trabalho foi realizar a mineração dos dados e com isso encontrar dados ocultos para melhor atenção aos casos necessários. Durante a análise foram realizados tratamento dos dados e clusterização dos mesmos para melhor análise.
+                        Análise exploratória de dados do IBGE para encontrar padrões e grupos que merecem mais atenção. Inclui tratamento dos dados e clusterização dos perfis.
                     </p>
                     <div class="tech-stack">
                         <span>Python</span> <span data-i18n="tags.machine_learning">Aprendizado de máquina</span>
@@ -304,7 +332,7 @@
                 <div class="project-card">
                     <h3 data-i18n="projects.assoc_rules.title">Regras de associação</h3>
                     <p data-i18n="projects.assoc_rules.desc">
-                        A análise desse projeto foi realizada de forma diferente. Utilizando regras de associação, como Support ,Confidence ,Lift ,Conviction. Visando a exploração e descoberta de quais ocorridos e caracteristicas levavam um cliente a abandonar um serviço de uma empresa de telefonia. De outra forma, analisar o que levava uma pessoa ao churn. Além das regras de associação foi utilizado o algoritmo FP-Growth para auxiliar na análise dos dados.
+                        Investiguei o que leva clientes de uma empresa de telefonia a cancelar o serviço (churn). Usei FP-Growth e métricas como support, confidence, lift e conviction para identificar os perfis de risco.
                     </p>
                     <div class="tech-stack">
                         <span>Python</span> <span data-i18n="tags.machine_learning">Aprendizado de máquina</span>
@@ -339,7 +367,7 @@
                 <div class="project-card">
                     <h3 data-i18n="projects.clustering.title">Clustering</h3>
                     <p data-i18n="projects.clustering.desc">
-                        Foi feita a análise e clusterização de um conjunto de dados sobre como era o rendimento de estudantes em uma escola, para descobrir como era o perfil dos alunos e como era a sua correlação. E se necessário, aplicar medidas poderiam ajudar aqueles com redimento não muito bom. Previarmente foi feita o ETL dos dados e também teve a necessidade da aplicação do PCA para ter uma melhor visualização dos grupos formados. Para o agrupamento foi utilizado o algortimo K-prototypes devido a sua capacidade de conseguir unir dados categóricos e não categóricos em cluster.
+                        Agrupei estudantes por perfil e rendimento escolar para apontar quem pode precisar de apoio. Usei K-Prototypes, que combina dados numéricos e categóricos, e PCA para visualizar os grupos.
                     </p>
                     <div class="tech-stack">
                         <span>Python</span> <span data-i18n="tags.machine_learning">Aprendizado de máquina</span>
@@ -369,7 +397,7 @@
                 <div class="project-card">
                     <h3 data-i18n="projects.embedding_cluster.title">Cluster de Embeddings</h3>
                     <p data-i18n="projects.embedding_cluster.desc">
-                        Experimento para análise de proximidade semântica com embeddings: frases e adjetivos são vetorizados e agrupados para revelar como modelos de linguagem organizam significados no espaço latente. O pipeline inclui geração de embeddings, redução de dimensionalidade (PCA/UMAP), clusterização e visualização interativa para validar hipóteses de prompt engineering e similaridade textual.
+                        Experimento que mede a proximidade semântica entre frases e adjetivos ligados à personalidade. Os textos viram embeddings, são agrupados e visualizados com PCA/UMAP para apoiar a criação de prompts.
                     </p>
                     <div class="tech-stack">
                         <span>Python</span> <span>Embeddings</span>
@@ -398,54 +426,6 @@
                     </div>
                 </div>
 
-<div class="project-card">
-                    <h3 data-i18n="projects.f1_vrum.title">F1 vrum-vrum</h3>
-                    <p data-i18n="projects.f1_vrum.desc">
-                        Uma API utilizando FastAPI. O intuito do projeto é construir uma API com os dados das temporadas da fórmula 1. A API vai permitir consultar Pilotos, Equipes, Circuitos, Corridas, Temporadas e Resultados.
-                    </p>
-                    <div class="tech-stack">
-                        <span>Python</span> <span>FastAPI</span>
-                        <span data-i18n="tags.statistics">Estatística</span> <span>sqlalchemy</span>
-                        <span data-i18n="tags.data">Dados</span> <span>Postgres</span>
-                        <span>ORM</span> <span>Docker</span>
-                        <span data-i18n="tags.automation">Automação</span>
-                                            <span data-i18n="tags.software_engineering">Engenharia de software</span>
-                    </div>
-                    <div class="links">
-                        <div class="codigo_link">
-                            <a
-                                href="https://github.com/PedroVSD/F1-vrum-vrum"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-                                <svg xmlns="http://www.w3.org/2000/svg"
-                                     width="16"
-                                     height="16"
-                                     fill="currentColor"
-                                     class="bi bi-github"
-                                     viewBox="0 0 16 16">
-                                    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
-                                </svg>
-                            </a>
-
-                            <a href="#">
-                                Codeberg
-                            </a>
-                        </div>
-
-                        <div class="btn_pagina">
-                            <a href="projetos/f1_vrum.html">
-                                <svg class="circle-border" viewBox="0 0 44 44">
-                                            <rect x="1" y="1" width="42" height="42"/>
-                                        </svg>
-
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-arrow-right-icon lucide-circle-arrow-right"><circle cx="12" cy="12" r="10"/><path d="m12 16 4-4-4-4"/><path d="M8 12h8"/></svg>
-                            </a>
-                        </div>
-                    </div>
-
-
-                </div>
 </div>
             <h2 data-i18n="projects.neural_networks">Redes Neurais</h2>
             <div class="projects-grid redes-neurais">
@@ -454,9 +434,9 @@
 
 
                 <div class="project-card">
-                    <h3 data-i18n="projects.rnn.title">Rede neural recorrente</h3>
+                    <h3 data-i18n="projects.rnn.title">Rede neural convolucional (CNN)</h3>
                     <p data-i18n="projects.rnn.desc">
-                        Neste projeto, desenvolvi um classificador de imagens utilizando o conjunto de dados CIFAR-10. Para a validação, utilizei a técnica de holdout, dividindo os dados em 80% para treinamento, 10% para teste e 10% para validação. Para reduzir o overfitting, apliquei a técnica de data augmentation, realizando operações de espelhamento, rotação e normalização das imagens durante o treinamento.
+                        Classificador de imagens do CIFAR-10, com 10 classes, feito em PyTorch. Para reduzir o overfitting, usei data augmentation com espelhamento e rotação das imagens.
                     </p>
                     <div class="tech-stack">
                         <span>Python</span>
@@ -490,12 +470,9 @@
                     </div>
                 </div>
                 <div class="project-card">
-                    <h3 data-i18n="projects.encoders.title">Rede neural recorrente(encoders)</h3>
+                    <h3 data-i18n="projects.encoders.title">Autoencoder variacional (VAE)</h3>
                     <p data-i18n="projects.encoders.desc">
-                        Implementação de auto encoders para detecção de
-                        anomalias em imagens. O objetivo foi ir alterando
-                        variáveis da arquitetura para um melhor resultado na
-                        detecção de anomalias.
+                        Detector de anomalias treinado com o Fashion-MNIST: a rede aprende a reconhecer imagens conhecidas e a sinalizar as que fogem do padrão. O modelo comprime cada imagem de 784 para 32 dimensões.
                     </p>
                     <div class="tech-stack">
                         <span>Python</span>
@@ -531,7 +508,7 @@
                 <div class="project-card">
                     <h3 data-i18n="projects.lstm.title">Rede neural LSTM</h3>
                     <p data-i18n="projects.lstm.desc">
-                        Desenvolvi um estimador de preço para o Bitcoin utilizando LSTM. Utilizei o histórico de variações de preço da moeda, mas considerei apenas dados a partir de 2023. Por quê? Porque meu experimento levava mais de 6 horas para ser concluído, isso utilizando a GPU do Google Colab. Normalizei os atributos usando o z-score, pois essa é (até onde sei) a melhor maneira de normalizar sem causar flutuações significativas nas médias e nos desvios-padrão dos dados, nem permitir que eles sejam influenciados por variações extremas.
+                        Estimador do preço do Bitcoin a partir do histórico de preços desde 2023. Os dados foram normalizados com z-score, e o treino levou mais de 6 horas na GPU do Google Colab.
                     </p>
                     <div class="tech-stack">
                         <span>Python</span>
@@ -568,14 +545,15 @@
             <h2 data-i18n="projects.software_engineering">Engenharia de software</h2>
             <div class="projects-grid desenvolvimento">
                 <div class="project-card">
-                    <h3 data-i18n="projects.bot_api_f1.title">Bot API F1</h3>
+                    <h3 data-i18n="projects.bot_api_f1.title">Bot e API de F1</h3>
                     <p data-i18n="projects.bot_api_f1.desc">
-                        Uma API que utiliza um bot do Telegram para informar sobre corridas, pilotos e as notícias mais recentes sobre o esporte. Essas informações são coletadas via scraping e passadas para uma LLM que condensa e organiza melhor o texto.
+                        Bot do Telegram que informa sobre corridas, pilotos e notícias da Fórmula 1. Os dados são coletados via scraping e resumidos por uma LLM. O projeto também inclui a F1 vrum-vrum, uma API em FastAPI para consultar dados das temporadas.
                     </p>
                     <div class="tech-stack">
                         <span>Python</span> <span>FastAPI</span>
                         <span>Telegram Bot</span> <span>Web Scraping</span>
-                        <span>LLM</span> <span data-i18n="tags.automation">Automação</span>
+                        <span>LLM</span> <span>Postgres</span>
+                        <span>Docker</span> <span data-i18n="tags.automation">Automação</span>
                     </div>
                     <div class="links">
                         <div class="codigo_link">
@@ -583,6 +561,24 @@
                                 href="https://github.com/PedroVSD/bot_api_f1"
                                 target="_blank"
                                 rel="noopener noreferrer"
+                                title="bot_api_f1"
+                                aria-label="GitHub: bot_api_f1"
+                            >
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                     width="16"
+                                     height="16"
+                                     fill="currentColor"
+                                     class="bi bi-github"
+                                     viewBox="0 0 16 16">
+                                    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
+                                </svg>
+                            </a>
+                            <a
+                                href="https://github.com/PedroVSD/F1-vrum-vrum"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                title="F1-vrum-vrum"
+                                aria-label="GitHub: F1-vrum-vrum"
                             >
                                 <svg xmlns="http://www.w3.org/2000/svg"
                                      width="16"
@@ -615,7 +611,7 @@
                 <div class="project-card">
                     <h3 data-i18n="projects.ecommerce.title">E-commerce de jogos</h3>
                     <p data-i18n="projects.ecommerce.desc">
-                        Construí uma plataforma de e-commerce full stack utilizando AdonisJS que roda sobre o NodeJS. A plataforma se trata de uma loja de jogos, seguindo o padrão MVC para diversas plataformas, desde PC até o PS5. O backend do projeto foi construído com uma API REST, contendo autenticação, controle de sessões e gerênciamento de de dados(SQLite). O controle do banco de dados foi feito utilizando ORM, tendo migrations e seeders, utilizado a API RWAG para a população de dados. Como funcionalidades do projeto há, CRUD de usuários e itens com painel administrativo, lista de desejos e sistema de comentários. Além disso o projeto contém debouncing e paginação para consultas ao banco de dados, persistência de carrinho de compras e a integração do gateway de pagamentos Stripe.
+                        Loja de jogos full stack em AdonisJS, com API REST, autenticação, painel administrativo e pagamentos via Stripe. Também tem lista de desejos, comentários e carrinho persistente.
                     </p>
                     <div class="tech-stack">
                         <span data-i18n="tags.web_dev">Desenvolvimento web</span> <span>TypeScript</span>
@@ -651,7 +647,7 @@
                 <div class="project-card">
                     <h3 data-i18n="projects.hub_alunos.title">HUB de Alunos</h3>
                     <p data-i18n="projects.hub_alunos.desc">
-                        Plataforma colaborativa para conectar estudantes: compartilhamento de materiais por disciplina, fóruns tira-dúvidas, mural de eventos e sistema de mentoria. Construída com Next.js App Router, autenticação RBAC, Prisma + Postgres, validação Zod e design mobile-first.
+                        Plataforma para estudantes compartilharem materiais, tirarem dúvidas, acompanharem eventos e encontrarem mentoria. Feita com Next.js, Prisma e Postgres.
                     </p>
                     <div class="tech-stack">
                         <span>Next.js</span> <span>TypeScript</span> <span>Prisma</span> <span>Postgres</span> <span>Tailwind</span> <span>NextAuth</span>
@@ -674,7 +670,7 @@
                 <div class="project-card">
                     <h3 data-i18n="projects.refatoracao_extensao.title">Refatoração do Projeto de Extensão</h3>
                     <p data-i18n="projects.refatoracao_extensao.desc">
-                        Modernização de sistema legado de extensão universitária via Strangler Fig: de monolito acoplado para Clean Architecture com SOLID, inversão de dependência, suíte de testes (18% → 74% cobertura), Docker e CI/CD — reduzindo deploy de 45min para 6min.
+                        Reduzi o tempo de deploy de 45 para 6 minutos e elevei a cobertura de testes de 18% para 74% em um sistema legado da universidade. A migração para Clean Architecture foi gradual, com Docker e CI/CD.
                     </p>
                     <div class="tech-stack">
                         <span>Clean Architecture</span> <span>SOLID</span> <span>Docker</span> <span>CI/CD</span> <span>Vitest</span> <span>TypeScript</span>
@@ -700,10 +696,7 @@
                 <div class="project-card">
                     <h3 data-i18n="projects.comp_prog.title">Programação competitiva e algoritmos</h3>
                     <p data-i18n="projects.comp_prog.desc">
-                        Parte referente ao meu estudo/projetos de estudo em
-                        algoritmos. O que me levou ao estudo para participar de
-                        maratonas de programação. Também há resoluções de alguns
-                        problemas do leetcode.
+                        Meus estudos de algoritmos e estruturas de dados para maratonas de programação, com soluções de problemas do LeetCode.
                     </p>
                     <div class="tech-stack">
                         <span data-i18n="tags.algorithms">Algoritmos</span>
@@ -739,45 +732,45 @@
             </div>
             <h2 data-i18n="projects.researchs">Pesquisa</h2>
             <div class="projects-grid pesquisa">
-                            <div class="project-card">
-                                <h3 data-i18n="projects.research.title">LLMs, economia e BigFive</h3>
-                                <p data-i18n="projects.research.desc">
-                                    Durante meu TCC desenvolvi uma pesquisa que engloba Computação, economia e psicologia. O intuito foi utilizar LLMs para simular tomadas de decisões e estudar a estratégia das LLMs. E como variações do espectro de personalidade dividido pelo BigFive e contextos macro econômicos influenciam a tomada de decisão.
-                                </p>
-                                <div class="tech-stack">
-                                    <span>Python</span>
-                                    <span data-i18n="tags.research_tags">Pesquisa</span>
-                                </div>
-                                <div class="links">
-                                    <div class="codigo_link">
-                                        <a
-                                            href="https://github.com/PedroVSD/lib-teste-bigfive-llm"
-                                            target="_blank"
-                                        >
-                                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-github" viewBox="0 0 16 16">
-                                              <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
-                                            </svg>
-                                        </a>
-                                        <a href="#">Codeberg</a>
-                                    </div>
-                                    <div class="btn_pagina">
-                                        <a href="projetos/pesquisa-llm-bigfive.html">
-                                            <svg class="circle-border" viewBox="0 0 44 44">
-                                                <rect x="1" y="1" width="42" height="42"/>
-                                            </svg>
-
-                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-arrow-right-icon lucide-circle-arrow-right"><circle cx="12" cy="12" r="10"/><path d="m12 16 4-4-4-4"/><path d="M8 12h8"/></svg>
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
+                <div class="project-card">
+                    <h3 data-i18n="projects.research.title">LLMs, economia e BigFive</h3>
+                    <p data-i18n="projects.research.desc">
+                        Pesquisa do meu TCC que une computação, economia e psicologia. Uso LLMs para simular decisões econômicas e analisar como a personalidade (Big Five) e o contexto macroeconômico influenciam as escolhas.
+                    </p>
+                    <div class="tech-stack">
+                        <span>Python</span>
+                        <span data-i18n="tags.research_tags">Pesquisa</span>
+                    </div>
+                    <div class="links">
+                        <div class="codigo_link">
+                            <a
+                                href="https://github.com/PedroVSD/lib-teste-bigfive-llm"
+                                target="_blank"
+                            >
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-github" viewBox="0 0 16 16">
+                                  <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
+                                </svg>
+                            </a>
+                            <a href="#">Codeberg</a>
                         </div>
+                        <div class="btn_pagina">
+                            <a href="projetos/pesquisa-llm-bigfive.html">
+                                <svg class="circle-border" viewBox="0 0 44 44">
+                                    <rect x="1" y="1" width="42" height="42"/>
+                                </svg>
+
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-arrow-right-icon lucide-circle-arrow-right"><circle cx="12" cy="12" r="10"/><path d="m12 16 4-4-4-4"/><path d="M8 12h8"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
             <h2 data-i18n="about_me.title">Um pouco sobre mim</h2>
             <div class="projects-grid">
                 <div class="project-card">
                     <h3 data-i18n="about_me.subtitle">Um pouco sobre meu aprendizado</h3>
                     <p data-i18n="about_me.desc">
-                        Durante a faculdade comecei meus estudos pela linguagem C. Depois disso ao estudar POO aprendi sobre o conceito utilizando a linguagem JAVA, isso vendo polimorfismo, herança e encapsulamento. Também estudei um pouco de C++ para programação competitiva. Como há no portifólio também já utilizei a linguagem TypeScript para construir um e-commerc com NodeJS(utilizando agentes). Atualmente tenho focado mais em python, Golang e SQL. Onde tenho estudo mais a parte prática, um pouco de modelagem e Querys(uma vez que as aulas de banco de dados não foram lá essas coisas) por conta do caminho que pretendo seguir, Ciência de dados/MLOps. Utilizo linux em meu laptop para programar e também para aprendizado que envolve docker, terminal etc. Na faculdade também dirigi meus estudos para a área de inteligência artificial, estudando matérias como inteligência artificial, aprendizado de máquina, mineração de dados, redes neurais, processamento de linguagem natural e sistemas de recomendação. Agora estou estudando outro eixo, a parte de engenharia e arquitetura de software. Para finalizar, venho estudando system desing.
+                        Comecei a programar em C, aprendi orientação a objetos com Java e estudei C++ para programação competitiva. Também usei TypeScript e Node.js, com apoio de agentes, para construir um e-commerce. Hoje meu foco é Python, Go e SQL, voltado para Ciência de Dados e MLOps. Na faculdade, direcionei meus estudos para inteligência artificial: aprendizado de máquina, mineração de dados, redes neurais, processamento de linguagem natural e sistemas de recomendação. No dia a dia uso Linux e Docker, e venho estudando arquitetura de software e system design.
                     </p>
                     <div class="tech-stack">
                         <span>C</span>
@@ -846,7 +839,7 @@
         <footer>
             <p data-i18n="footer.text">2025 Pedro Vitor. Obrigado pela visita. :)</p>
         </footer>
-        <script src="index.js"></script>
-        <script src="f1-track.js"></script>
+        <script src="index.js?v=2"></script>
+        <script src="f1-track.js?v=2"></script>
     </body>
 </html>

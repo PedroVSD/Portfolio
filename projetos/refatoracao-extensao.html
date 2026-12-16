@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <meta name="description" content="Refatoração do Projeto de Extensão" />
+        <meta name="description" content="Modernização de sistema legado de extensão universitária: de monolito acoplado a arquitetura limpa, testes e observabilidade." />
         <title data-i18n="project_pages.refatoracao_extensao.title">Refatoração Extensão | Pedro Vitor</title>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -51,7 +51,8 @@
                         <p data-i18n="project_pages.refatoracao_extensao.about_p1">Sistema legado de gestão de projetos de extensão com código acoplado, sem testes e deploy manual. O objetivo foi refatorar sem reescrever do zero (strangler fig): isolar domínios, aplicar SOLID e Clean Architecture e criar suíte de testes para habilitar evolução contínua.</p>
                         <p data-i18n="project_pages.refatoracao_extensao.about_p2">Mapeei fluxos críticos (cadastro de propostas, avaliação, certificação), quebrei god classes, introduzi casos de uso, repositórios e injeção de dependência. Pipeline CI passou a rodar lint, testes e build de imagem Docker a cada PR.</p>
                     </article>
-                    <article class="content-section">
+                    <!-- Galeria oculta até ter imagens reais: para exibir, remova "hidden" -->
+                    <article class="content-section" hidden>
                         <h2 data-i18n="project_pages.refatoracao_extensao.gallery_title">Galeria — Antes e Depois</h2>
                         <p data-i18n="project_pages.refatoracao_extensao.gallery_desc">Diagramas de arquitetura e métricas de qualidade.</p>
                         <div class="image-grid">

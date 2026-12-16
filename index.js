@@ -135,10 +135,11 @@ function getCurrentLanguage() {
 
 async function loadLanguage(language) {
   try {
-    let response = await fetch(`./locales/${language}.json`);
+    // "no-cache" confirma com o servidor se o texto mudou, evitando traduções antigas
+    let response = await fetch(`./locales/${language}.json`, { cache: "no-cache" });
 
     if (!response.ok) {
-      response = await fetch(`../locales/${language}.json`);
+      response = await fetch(`../locales/${language}.json`, { cache: "no-cache" });
     }
 
     if (!response.ok) {

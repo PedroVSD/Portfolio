@@ -1,4 +1,7 @@
 {
+  "meta": {
+    "title": "Pedro Vitor | Data Scientist"
+  },
   "navbar": {
     "about": "About",
     "projects": "Projects",
@@ -17,80 +20,80 @@
     "neural_networks": "Neural Networks",
     "software_engineering": "Software Engineering",
     "algorithms": "Algorithms",
-    "researchs": "Researchs",
+    "researchs": "Research",
     "rec_system": {
       "title": "Recommender System",
-      "desc": "I implemented and evaluated two recommendation systems: a memory-based approach using KNN and a model-based approach using Funk's SVD. The pipeline involved dataset cleaning and organization, data normalization, model training, and performance evaluation. In the SVD-based approach, latent factors for users and items were learned to model their interactions. For both approaches, I performed hyperparameter tuning to optimize the models and compare their performance. The model achieved an RMSE of 0.8527 and a validation RMSE of 0.9313. The project includes a paper detailing the methodology, experiments, and results."
+      "desc": "I compared two recommendation approaches: memory-based KNN and model-based Funk SVD. SVD performed best, with a validation RMSE of 0.9313. The project includes a paper covering the methodology and experiments.",
+      "short": "KNN and SVD compared at predicting ratings, with a paper."
     },
     "movie_rec": {
       "title": "Movie Recommender System",
-      "desc": "A simple movie recommendation system that, unlike the one described above, was built using the Scikit-learn library. The user selects the number of movies they wish to rate and assigns a score to each one. Based on this, the system recommends a list of movies the user is likely to enjoy. Two approaches were implemented: one using a \"bag of words\" (or \"soup of words\") technique and another that did not use this approach."
+      "desc": "Users rate a few movies and get a list of suggestions. Built with Scikit-learn, it compares a version using bag of words with one that does not. In my tests, the version without bag of words came closer to users' tastes."
     },
     "mini_course": {
       "title": "Machine Learning Short Course",
-      "desc": "Planned and taught an introductory mini-course covering supervised learning concepts, including Linear Regression, Logistic Regression, Decision Trees, and Clustering. The course provided a practical and instructional overview of the entire machine learning pipeline—from preprocessing to model training and evaluation—using Python and Scikit-learn. The presentation was open to the general academic community."
+      "desc": "I planned and taught an introductory course open to the academic community. It walks through the whole machine learning pipeline in Python and Scikit-learn, covering regression, classification and clustering."
     },
     "data_analysis": {
       "title": "Data Analysis",
-      "desc": "An exploratory data analysis (EDA) was conducted using data collected by the IBGE (Brazilian Institute of Geography and Statistics). The aim of the study was to perform data mining to uncover hidden insights, thereby enabling better attention to cases requiring it. Data preprocessing and clustering were carried out during the analysis to facilitate a more effective examination."
+      "desc": "Exploratory analysis of data from IBGE, Brazil's national statistics institute, to find patterns and groups that need more attention. Includes data cleaning and profile clustering."
     },
     "assoc_rules": {
       "title": "Association Rules",
-      "desc": "This project was analyzed using a different approach, employing association rules, such as Support, Confidence, Lift, and Conviction, to explore and discover the events and characteristics that led customers to abandon a telephone company's service (i.e., to identify the factors driving churn). In addition to association rules, the FP-Growth algorithm was used to assist in the data analysis."
+      "desc": "I investigated what leads a phone company's customers to cancel their service (churn). I used FP-Growth and metrics such as support, confidence, lift and conviction to identify at-risk profiles."
     },
     "clustering": {
       "title": "Clustering",
-      "desc": "An analysis and clustering process was performed on a dataset regarding student performance at a school to identify student profiles and examine correlations. The goal was to determine whether measures should be implemented to assist students with poor performance. Preliminary data ETL was conducted, and PCA was applied to improve the visualization of the resulting groups. The K-prototypes algorithm was selected for clustering due to its ability to handle a mix of categorical and non-categorical data."
+      "desc": "I grouped students by profile and school performance to show who may need support. I used K-Prototypes, which combines numerical and categorical data, and PCA to visualize the groups."
     },
     "embedding_cluster": {
       "title": "Embedding Cluster",
-      "desc": "Experiment for semantic proximity with embeddings: sentences and adjectives are vectorized and grouped to reveal how language models organize meaning in latent space. Pipeline includes embedding generation, dimensionality reduction (PCA/UMAP), clustering and interactive visualization to validate prompt engineering hypotheses and textual similarity."
+      "desc": "An experiment measuring the semantic proximity between sentences and adjectives related to personality. Texts are turned into embeddings, clustered and visualized with PCA/UMAP to support prompt design."
     },
     "rnn": {
-      "title": "Recurrent Neural Network",
-      "desc": "In this project, we developed an image classifier using the CIFAR-10 dataset. For validation, I employed a holdout technique, splitting the data into 80% for training, 10% for testing, and 10% for validation. To mitigate overfitting, I applied data augmentation, performing image mirroring, rotation, and normalization during training."
+      "title": "Convolutional Neural Network (CNN)",
+      "desc": "A PyTorch image classifier for the 10 classes of CIFAR-10. To reduce overfitting, I used data augmentation with image flipping and rotation."
     },
     "encoders": {
-      "title": "Recurrent Neural Network (Encoders)",
-      "desc": "On VAEs i created an anomaly detector. So the neural network learn how to tell the difference, between an image she recognizes and one she doesn't. For this one i got the fashionmnist dataset. Again i used holdout for separate the dataset 80/10/10. The model compression is from 748 to 32 dimensions."
+      "title": "Variational Autoencoder (VAE)",
+      "desc": "An anomaly detector trained on Fashion-MNIST: the network learns to recognize familiar images and flag the ones that don't fit. The model compresses each image from 784 to 32 dimensions."
     },
     "lstm": {
       "title": "LSTM Neural Network",
-      "desc": "On LSTM i desing a price estimator for bitcoin price. I used the bitcoin historic price change, but i only took data from 2023 onwards. Why? Because my experiment was taking more than 6 hours to complete. And yes using the VGA on google colab. I normalizes the atributes using the z-score, because is (as far as I know) the best way to normalize without experiencing significant fluctuations in the data's means and standard deviations, and without the data being influenced by extreme variations."
-    },
-    "f1_vrum": {
-      "title": "F1 vrum-vrum",
-      "desc": "An API built using FastAPI. The project aims to create an API featuring Formula 1 season data. It will allow users to query drivers, teams, circuits, races, seasons, and results."
+      "desc": "A Bitcoin price estimator based on price history since 2023. The data was normalized with z-score, and training took more than 6 hours on a Google Colab GPU."
     },
     "ecommerce": {
       "title": "Gaming E-commerce",
-      "desc": "I built a full-stack e-commerce platform using AdonisJS, which runs on Node.js. The platform is a game store following the MVC pattern that supports various platforms ranging from PC to PS5. The backend was built as a REST API featuring authentication, session management, and database management (using SQLite). Database operations were handled via an ORM (including migrations and seeders), and the RAWG API was used to populate the data. Project features include CRUD functionality for users and items (with an admin dashboard), a wishlist, and a commenting system. Additionally, the project implements debouncing and pagination for database queries, shopping cart persistence, and integration with the Stripe payment gateway."
+      "desc": "A full-stack game store built with AdonisJS, featuring a REST API, authentication, an admin dashboard and Stripe payments. It also has a wishlist, comments and a persistent cart."
     },
     "hub_alunos": {
       "title": "Student HUB",
-      "desc": "Collaborative platform to connect students: material sharing by subject, Q&A forums, event board and mentorship system. Built with Next.js App Router, RBAC auth, Prisma + Postgres, Zod validation and mobile-first design."
+      "desc": "A platform for students to share materials, ask questions, follow events and find mentoring. Built with Next.js, Prisma and Postgres."
     },
     "refatoracao_extensao": {
       "title": "Extension Project Refactoring",
-      "desc": "Legacy university extension system modernization via Strangler Fig: from coupled monolith to Clean Architecture with SOLID, dependency inversion, test suite (18% → 74% coverage), Docker and CI/CD — cutting deploy from 45min to 6min."
+      "desc": "I cut deploy time from 45 to 6 minutes and raised test coverage from 18% to 74% in a legacy university system. The move to Clean Architecture was gradual, with Docker and CI/CD."
     },
     "comp_prog": {
       "title": "Competitive Programming & Algorithms",
-      "desc": "Refers to my study and projects focused on algorithms, which led me to prepare for programming marathons. Also includes solutions for several LeetCode problems."
+      "desc": "My studies of algorithms and data structures for programming contests, with solutions to LeetCode problems."
     },
     "research": {
       "title": "LLMs, economics and BigFive",
-      "desc": "For my capstone project, I conducted research integrating Computer science, economics, and psychology. The goal was to use LLMs to simulate decision-making and analyze their strategies, specifically examining how variations across the Big Five personality spectrum and macroeconomic contexts influence those decisions."
+      "desc": "My thesis research, combining computer science, economics and psychology. I use LLMs to simulate economic decisions and analyze how personality (Big Five) and macroeconomic context influence choices.",
+      "short": "How personality influences decisions simulated by LLMs."
     },
     "bot_api_f1": {
-      "title": "F1 Bot API",
-      "desc": "An API that uses a Telegram bot to report on races, drivers and the latest news about the sport. This information is collected via scraping and passed to an LLM that condenses and better organizes the text."
-    }
+      "title": "F1 Bot and API",
+      "desc": "A Telegram bot that reports on Formula 1 races, drivers and news. The data is scraped and summarized by an LLM. The project also includes F1 vrum-vrum, a FastAPI service for querying season data.",
+      "short": "Race news on Telegram, summarized by an LLM."
+    },
+    "featured": "Featured"
   },
   "about_me": {
     "title": "A Little About Me",
     "subtitle": "A Little About My Learning Journey",
-    "desc": "During university, I began my studies with C. Later, while studying OOP, I learned core concepts using JAVA, covering polymorphism, inheritance, and encapsulation. I also studied C++ for competitive programming. As shown in the portfolio, I have used TypeScript to build an e-commerce with NodeJS (using agents). Currently, I am focusing more on Python, Golang, and SQL—practicing hands-on skills, modeling, and queries—to pursue my desired career path in Data Science / MLOps. I use Linux on my laptop for programming and learning, including Docker, terminal usage, and more. During college, I also focused my studies on artificial intelligence, covering subjects such as AI, machine learning, data mining, neural networks, natural language processing, and recommendation systems. Now, I am exploring a different area: software engineering and architecture. To finish, i'm studying system desing."
+    "desc": "I started programming in C, learned object-oriented programming with Java and studied C++ for competitive programming. I also used TypeScript and Node.js, with the help of agents, to build an e-commerce. Today I focus on Python, Go and SQL, aimed at Data Science and MLOps. At university, I directed my studies toward artificial intelligence: machine learning, data mining, neural networks, natural language processing and recommender systems. I use Linux and Docker day to day, and I have been studying software architecture and system design."
   },
   "contact": {
     "title": "Get in Touch",
@@ -108,12 +111,13 @@
     "dyn_prog": "Dynamic Programming",
     "prog_logic": "Programming Logic",
     "data": "Data",
-    "research_tags": "Researchs",
+    "research_tags": "Research",
     "automation": "Automation",
     "software_engineering": "Software Engineering"
   },
   "links": {
-    "demo": "Live Demo"
+    "demo": "Live Demo",
+    "view_project": "View project"
   },
   "footer": {
     "text": "2025 Pedro Vitor. Thanks for visiting. :)"
@@ -154,7 +158,7 @@
       "about_p1": "Unlike the previous collaborative system, this is content-based. Flow: user rates movies, system computes similarity to suggest new titles.",
       "about_p2": "Two approaches were engineered: with bag-of-words — joining genres, cast/director and synopsis into a TF-IDF vector — and without BoW, using only structured metadata. Comparison shows textual context gain.",
       "gallery_title": "Gallery — Vectorization and Ranking",
-      "gallery_desc": "Add here: sparse TF-IDF matrix, similarity heatmap and top-N ranking example. Replace SVGs in img/.",
+      "gallery_desc": "TF-IDF matrix, similarity heatmap and top-N ranking example.",
       "gallery_img1_alt": "TF-IDF matrix visualization",
       "gallery_img1_caption": "Figure 1 — Sparse TF-IDF matrix (terms vs movies).",
       "gallery_img2_alt": "Cosine similarity heatmap",
@@ -179,7 +183,7 @@
       "about_p1": "Course designed and taught by me, open to the community, with hands-on focus. Covered supervised learning — Linear Regression, Logistic Regression, Decision Trees — and clustering intro.",
       "about_p2": "Differentiator was showing the whole pipeline: data understanding → preprocessing → training → evaluation (metrics, confusion matrix, ROC) → overfitting/underfitting — all in Python with Scikit-learn.",
       "gallery_title": "Gallery — Materials and Classes",
-      "gallery_desc": "Insert slide screenshots, class photos and metric charts used in class.",
+      "gallery_desc": "Slides, class photos and metric charts used in class.",
       "gallery_img1_alt": "ML pipeline slide",
       "gallery_img1_caption": "Figure 1 — Slide: full ML pipeline.",
       "gallery_img2_alt": "Classroom photo",
@@ -204,7 +208,7 @@
       "about_p1": "Using public IBGE microdata, I performed an end-to-end Exploratory Data Analysis: dictionary understanding, inconsistency handling, imputation, normalization and correlation visualization to mine hidden insights.",
       "about_p2": "Second phase was clustering to group similar profiles, enabling segmented reading instead of overall average.",
       "gallery_title": "Gallery — Visual EDA",
-      "gallery_desc": "Replace with: correlation heatmap, regional histograms and cluster PCA.",
+      "gallery_desc": "Correlation heatmap, regional histograms and cluster PCA.",
       "gallery_img1_alt": "Correlation heatmap",
       "gallery_img1_caption": "Figure 1 — Correlation heatmap across IBGE variables.",
       "gallery_img2_alt": "Histograms by age and income",
@@ -229,7 +233,7 @@
       "about_p1": "Instead of traditional EDA, analysis was guided by association rules to discover attribute combinations preceding churn. Metrics like Support, Confidence, Lift and Conviction filtered relevant rules.",
       "about_p2": "FP-Growth (via mlxtend) accelerated frequent itemset mining vs Apriori, allowing multiple support thresholds.",
       "gallery_title": "Gallery — Rules and Itemsets",
-      "gallery_desc": "Include rule graph, top frequent itemsets and lift vs confidence scatter.",
+      "gallery_desc": "Rule graph, most frequent itemsets and lift vs confidence scatter.",
       "gallery_img1_alt": "Association rule graph",
       "gallery_img1_caption": "Figure 1 — Antecedent → consequent graph (size = support, color = lift).",
       "gallery_img2_alt": "Frequent itemsets table",
@@ -254,7 +258,7 @@
       "about_p1": "Student performance dataset with numerical (grades, attendance, study hours) and categorical (shift, parental education, method) attributes. Goal was to discover profiles and correlations to act where performance is low.",
       "about_p2": "Differentiator was K-Prototypes — K-Means extension handling mixed variables — instead of dropping categoricals. PCA only for 2D visualization.",
       "gallery_title": "Gallery — Clusters and Profiles",
-      "gallery_desc": "Add PCA 2D, radar per cluster and silhouette.",
+      "gallery_desc": "2D PCA, radar chart per cluster and silhouette.",
       "gallery_img1_alt": "PCA 2D projection of clusters",
       "gallery_img1_caption": "Figure 1 — Clusters projected in 2D via PCA.",
       "gallery_img2_alt": "Radar profile per cluster",
@@ -279,7 +283,7 @@
       "about_p1": "The project involves clustering based on semantic similarity. During my capstone project, I proposed an approach to a problem I was investigating for my experiments: combining prompting, psychology, and similarity. I wondered: why not use embeddings to measure the proximity between the phrases and the adjectives?",
       "about_p2": "These phrases and adjectives relate to the personality model proposed by Goldberg in his study, with the phrases drawn from the dataset used by the IPIP. I then generated embeddings for all these texts and measured the similarity between the phrases and the adjectives.",
       "gallery_title": "Gallery — Vector Space and Clusters",
-      "gallery_desc": "Replace with your charts: UMAP 2D of embeddings, cosine similarity heatmap and dendrogram/hierarchy of clusters.",
+      "gallery_desc": "2D UMAP of the embeddings, similarity heatmap and cluster hierarchy.",
       "gallery_img1_alt": "2D UMAP projection of embeddings",
       "gallery_img1_caption": "Figure 1 — 2D UMAP: sentences and adjectives colored by cluster. Proximity = semantic similarity.",
       "gallery_img2_alt": "Cosine similarity heatmap",
@@ -379,7 +383,7 @@
       "about_p1": "F1 Vrum-Vrum is a REST API built with FastAPI to centralize and expose historical and current Formula 1 data. I came up with the idea simply to learn and practice building APIs.",
       "about_p2": "The API allows querying Drivers, Teams, Circuits, Races, Seasons and Results. But as an MVP, what you can do is receive news and information about race weekends directly on Telegram or email. The project runs with Docker.",
       "gallery_title": "A bit about the API",
-      "gallery_desc": "ER diagram, Swagger UI and JSON response example.",
+      "gallery_desc": "Race news, Swagger UI and Telegram messages.",
       "gallery_img1_alt": "News",
       "gallery_img1_caption": "Figure 1: News about the race.",
       "gallery_img2_alt": "FastAPI Swagger UI",
