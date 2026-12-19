@@ -225,7 +225,6 @@ img {
     gap: 0.6rem;
     margin-bottom: 2.5rem;
     padding: 0.7rem 1rem;
-    border: 1px solid var(--border-color);
     border-radius: 0;
     color: var(--text-secondary);
     font-size: 0.9rem;
@@ -242,7 +241,6 @@ img {
 .back-button:hover {
     color: var(--btn-text-on-accent);
     background: var(--accent-color);
-    border-color: var(--accent-color);
     transform: translateX(-3px);
 }
 
@@ -321,7 +319,6 @@ img {
 .project-image {
     margin: 2rem 0;
     background: var(--card-bg);
-    border: 1px solid var(--border-color);
     border-radius: 0;
     overflow: hidden;
     box-shadow: none;
@@ -343,7 +340,6 @@ img {
     padding: 0.9rem 1.2rem;
     color: var(--text-secondary);
     font-size: 0.85rem;
-    border-top: 1px solid var(--border-color);
 }
 
 .image-grid {
@@ -369,7 +365,6 @@ img {
 .table-wrapper {
     width: 100%;
     overflow-x: auto;
-    border: 1px solid var(--border-color);
     border-radius: 0;
     background: var(--card-bg);
     box-shadow: none;
@@ -438,8 +433,6 @@ tbody tr:hover {
     padding: 0.8rem 2rem;
     border-radius: 0;
     font-weight: 700;
-
-    border: 2px solid var(--accent-color);
 
     transition: transform 0.2s, box-shadow 0.2s;
 }
